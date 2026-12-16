@@ -150,7 +150,7 @@ h3 { font-size: 1.25rem; }
   color: var(--brand-gray);
 }
 
-.main-nav ul {
+.main-nav > ul {
   display: flex;
   gap: 4px;
   align-items: center;
