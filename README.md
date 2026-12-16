@@ -28,7 +28,8 @@ Built as a static site (plain HTML/CSS/JS, no build step) in a strict **black & 
 - **Kick-off times**: the NSWRL draw publishes UTC; the site shows Sydney local time (AEST, UTC+10 — May–Aug is before daylight saving). Published UTC instants are kept in `fixtures.js` (`ko`) alongside the display time (`koLocal`).
 - **Nav**: 3 key items (Home, Key Dates, Join the Flock) + a "More ▾" dropdown with the rest, on every page.
 - **Playbook password gate**: `playbook.html` is gated by a password (default `flock2027`). The check is a SHA-256 comparison in `assets/js/main.js` (`initPlaybookGate`) — change the `HASH` constant to change the password. NOTE: this is obfuscation only (a static site has no real login); it keeps casual visitors out but not anyone who reads the source. For real protection you'd need a host with auth (e.g. Cloudflare Access).
-- **Join the Flock EOI**: `join.html` — form composes a pre-filled email (mailto) to the club. Change the recipient in `initJoinForm` in `assets/js/main.js`.
+- **Join the Flock EOI**: `join.html` embeds the official Google Form ("Wenty Magpies HN EOI 2027") in an iframe, with a fallback link. Responses land in the form's linked Google Sheet.
+- **Calendar variants**: `calendar.html` renders two draft yearly calendars (Variant 1: Mon/Wed/Fri all season; Variant 2: + fortnightly Saturday from 6 Mar in preseason only), overlaid with the official draw. Edit `renderCalendarVariants` in `assets/js/main.js` (preseason/in-competition dates, training nights, fortnightly start).
 - **Playbook PDFs**: drop files into `content/` and update the `href`s in `playbook.html`.
 - **Videos**: replace the placeholder `.video-card` links in `videos.html` with YouTube/Vimeo URLs or embeds.
 - **Photos**: drop images into `assets/img/gallery/` and replace the `.ph` tiles in `gallery.html` with `<img>` tags.

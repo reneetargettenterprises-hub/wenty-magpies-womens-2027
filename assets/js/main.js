@@ -32,7 +32,83 @@ document.addEventListener("DOMContentLoaded", function () {
   initPlaybookGate();
   initJoinForm();
   renderSeasonCalendar();
+  renderCalendarVariants();
 });
+
+/* ---- Draft yearly calendar variants (calendar.html) ----
+   Preseason: 2027-03-01 .. 2027-05-21. In-competition: from 2027-05-22.
+   Variant 1: training Mon/Wed/Fri all season.
+   Variant 2: Mon/Wed/Fri + fortnightly Saturday (from Sat 2027-03-06) in preseason only. */
+function renderCalendarVariants() {
+  var host1 = document.getElementById("variant-1");
+  var host2 = document.getElementById("variant-2");
+  if (!host1 || !host2 || !window.MAGPIES_FIXTURES_2027) return;
+
+  var PRESEASON_START = "2027-03-01";
+  var IN_COMP_START = "2027-05-22";
+  var FORTNIGHT_START = "2027-03-06";
+  var NIGHTS = [1, 3, 5]; // Mon, Wed, Fri (0=Sun)
+
+  var matches = {};
+  window.MAGPIES_FIXTURES_2027.forEach(function (f) {
+    if (f.date) (matches[f.date] = matches[f.date] || []).push(f);
+  });
+
+  function isFortnightSat(dateStr) {
+    var d = new Date(dateStr + "T00:00:00Z");
+    if (d.getUTCDay() !== 6) return false;
+    var start = new Date(FORTNIGHT_START + "T00:00:00Z");
+    var weeks = Math.round((d - start) / (7 * 86400000));
+    return weeks % 2 === 0 && d >= start;
+  }
+
+  function dayType(dateStr, variant) {
+    var inComp = dateStr >= IN_COMP_START;
+    if (dateStr < PRESEASON_START) return null;
+    var m = matches[dateStr];
+    if (m && m.length) return m[0].type === "bye" ? "bye" : m[0].type;
+    var dow = new Date(dateStr + "T00:00:00Z").getUTCDay();
+    if (NIGHTS.indexOf(dow) !== -1) return "training";
+    if (variant === 2 && !inComp && isFortnightSat(dateStr)) return "sat";
+    return null;
+  }
+
+  function renderMonths(variant) {
+    var months = [
+      { y: 2027, m: 2, name: "March 2027" },
+      { y: 2027, m: 3, name: "April 2027" },
+      { y: 2027, m: 4, name: "May 2027" },
+      { y: 2027, m: 5, name: "June 2027" },
+      { y: 2027, m: 6, name: "July 2027" },
+      { y: 2027, m: 7, name: "August 2027" }
+    ];
+    var html = "";
+    months.forEach(function (mo) {
+      var firstDow = new Date(Date.UTC(mo.y, mo.m, 1)).getUTCDay();
+      var dim = new Date(Date.UTC(mo.y, mo.m + 1, 0)).getUTCDate();
+      html += '<div class="cal-month"><h3>' + mo.name + "</h3>";
+      html += '<div class="cal-grid"><span class="cal-dow">S</span><span class="cal-dow">M</span><span class="cal-dow">T</span><span class="cal-dow">W</span><span class="cal-dow">T</span><span class="cal-dow">F</span><span class="cal-dow">S</span>';
+      for (var i = 0; i < firstDow; i++) html += '<span class="cal-day empty"></span>';
+      for (var d = 1; d <= dim; d++) {
+        var key = mo.y + "-" + String(mo.m + 1).padStart(2, "0") + "-" + String(d).padStart(2, "0");
+        var t = dayType(key, variant);
+        var cls = "cal-day" + (t ? " " + t : "");
+        var label = "";
+        if (t === "training") label = "Training";
+        else if (t === "sat") label = "Training — fortnightly Sat";
+        else if (t === "home") label = "Match (H)";
+        else if (t === "away") label = "Match (A)";
+        else if (t === "bye") label = "Bye";
+        html += '<span class="' + cls + '"' + (label ? ' title="' + label + '"' : "") + ">" + d + (label ? "<em>" + label + "</em>" : "") + "</span>";
+      }
+      html += "</div></div>";
+    });
+    return '<div class="cal-months six">' + html + "</div>";
+  }
+
+  host1.innerHTML = renderMonths(1);
+  host2.innerHTML = renderMonths(2);
+}
 
 /* Playbook password gate — SHA-256 check, remembers unlock for the session.
    NOTE: this is obfuscation, not real security (static site). */

@@ -696,6 +696,7 @@ body.locked main, body.locked .site-footer { visibility: hidden; }
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
 }
+.cal-months.six { grid-template-columns: repeat(3, 1fr); }
 .cal-month h3 {
   font-size: 0.95rem;
   margin-bottom: 12px;
@@ -750,6 +751,15 @@ body.locked main, body.locked .site-footer { visibility: hidden; }
 .cal-day.home { background: var(--black); color: var(--white); border-color: var(--black); }
 .cal-day.away { background: var(--white); border: 2px solid var(--black); font-weight: 800; }
 .cal-day.bye { background: var(--mist); color: var(--ash); }
+.cal-day.training { background: var(--mist); border: 1px dashed var(--ash); color: var(--ink); }
+.cal-day.sat { background: var(--white); border: 2px dashed var(--black); font-weight: 800; }
+
+.variant-card {
+  background: var(--offwhite);
+  border: 1px solid var(--mist);
+  border-radius: var(--radius);
+  padding: 28px;
+}
 
 /* ---------- Responsive ---------- */
 
@@ -799,9 +809,9 @@ body.locked main, body.locked .site-footer { visibility: hidden; }
   .coach .photo { max-width: 180px; }
   .section { padding: 60px 0; }
   .hero { padding: 64px 0 72px; }
-  .cal-months { grid-template-columns: repeat(2, 1fr); }
+  .cal-months, .cal-months.six { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 520px) {
-  .cal-months { grid-template-columns: 1fr; }
+  .cal-months, .cal-months.six { grid-template-columns: 1fr; }
 }
