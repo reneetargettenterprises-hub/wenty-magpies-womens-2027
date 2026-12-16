@@ -24,7 +24,11 @@ Built as a static site (plain HTML/CSS/JS, no build step) in a strict **black & 
 - **Colours**: brand palette sampled from the logo — `#000000` black, `#FFFFFF` white, `#999999` gray — defined as `--brand-black/white/gray` at the top of `assets/css/style.css` and used throughout via the `--black/--white/--fog` variables.
 - **Players / coaches**: edit the cards in `roster.html` and `coaches.html`.
 - **Fixtures**: the 2027 draw lives in two places — the `.fixture` rows in `key-dates.html` / `index.html`, and `assets/js/fixtures.js` (which drives the season calendar grid). Keep them in sync.
-- **Season calendar**: `content/wenty-magpies-2027.ics` is a ready-to-import calendar of all 14 rounds + byes (kick-off times as published on nswrl.com.au). The "Season Calendar" grid on `key-dates.html` renders from `fixtures.js`. Download buttons on the home and key-dates pages.
+- **Season calendar**: `content/wenty-magpies-2027.ics` is a ready-to-import calendar of all 14 rounds + byes (absolute UTC instants, so every calendar app shows them in the viewer's local time). The "Season Calendar" grid on `key-dates.html` renders from `fixtures.js`. Download buttons on the home and key-dates pages.
+- **Kick-off times**: the NSWRL draw publishes UTC; the site shows Sydney local time (AEST, UTC+10 — May–Aug is before daylight saving). Published UTC instants are kept in `fixtures.js` (`ko`) alongside the display time (`koLocal`).
+- **Nav**: 3 key items (Home, Key Dates, Join the Flock) + a "More ▾" dropdown with the rest, on every page.
+- **Playbook password gate**: `playbook.html` is gated by a password (default `flock2027`). The check is a SHA-256 comparison in `assets/js/main.js` (`initPlaybookGate`) — change the `HASH` constant to change the password. NOTE: this is obfuscation only (a static site has no real login); it keeps casual visitors out but not anyone who reads the source. For real protection you'd need a host with auth (e.g. Cloudflare Access).
+- **Join the Flock EOI**: `join.html` — form composes a pre-filled email (mailto) to the club. Change the recipient in `initJoinForm` in `assets/js/main.js`.
 - **Playbook PDFs**: drop files into `content/` and update the `href`s in `playbook.html`.
 - **Videos**: replace the placeholder `.video-card` links in `videos.html` with YouTube/Vimeo URLs or embeds.
 - **Photos**: drop images into `assets/img/gallery/` and replace the `.ph` tiles in `gallery.html` with `<img>` tags.

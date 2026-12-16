@@ -15,8 +15,74 @@ document.addEventListener("DOMContentLoaded", function () {
   var yearEl = document.querySelector("[data-year]");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  var more = document.querySelector(".has-more");
+  var moreBtn = document.querySelector(".more-toggle");
+  if (more && moreBtn) {
+    moreBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      more.classList.toggle("open");
+      moreBtn.setAttribute("aria-expanded", more.classList.contains("open") ? "true" : "false");
+    });
+    document.addEventListener("click", function () { more.classList.remove("open"); });
+    more.querySelectorAll(".more-menu a").forEach(function (a) {
+      a.addEventListener("click", function () { more.classList.remove("open"); });
+    });
+  }
+
+  initPlaybookGate();
+  initJoinForm();
   renderSeasonCalendar();
 });
+
+/* Playbook password gate — SHA-256 check, remembers unlock for the session.
+   NOTE: this is obfuscation, not real security (static site). */
+function initPlaybookGate() {
+  var gate = document.getElementById("gate");
+  if (!gate) return;
+  var HASH = "01bb35ada8993b5bd0b2729232c0b3a0e8125ffeeeeaa32121748ff0e40e69a0"; // "flock2027"
+  function unlock() {
+    gate.classList.add("hidden");
+    document.body.classList.remove("locked");
+    try { sessionStorage.setItem("magpies-playbook", "1"); } catch (e) {}
+  }
+  if (sessionStorage.getItem("magpies-playbook") === "1") { unlock(); return; }
+  document.body.classList.add("locked");
+  var input = document.getElementById("gate-password");
+  var err = document.getElementById("gate-error");
+  document.getElementById("gate-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var buf = new TextEncoder().encode(input.value);
+    crypto.subtle.digest("SHA-256", buf).then(function (h) {
+      var hex = Array.from(new Uint8Array(h)).map(function (b) { return ("0" + b.toString(16)).slice(-2); }).join("");
+      if (hex === HASH) { unlock(); } else { err.textContent = "Incorrect password — ask a coach if you've forgotten it."; input.value = ""; }
+    });
+  });
+}
+
+/* Join the Flock EOI form — composes an email to the club (static site, no backend). */
+function initJoinForm() {
+  var form = document.getElementById("eoi-form");
+  if (!form) return;
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var d = new FormData(form);
+    var lines = [
+      "Name: " + (d.get("name") || ""),
+      "Email: " + (d.get("email") || ""),
+      "Phone: " + (d.get("phone") || ""),
+      "Position: " + (d.get("position") || ""),
+      "Experience: " + (d.get("experience") || ""),
+      "Combine availability: " + (d.get("availability") || ""),
+      "Notes: " + (d.get("notes") || "")
+    ];
+    var mailto = "mailto:join@wentworthvillemagpies.example?subject=" +
+      encodeURIComponent("Join the Flock — 2027 Combine EOI: " + (d.get("name") || "")) +
+      "&body=" + encodeURIComponent(lines.join("\n"));
+    window.location.href = mailto;
+    var ok = document.getElementById("eoi-sent");
+    if (ok) ok.style.display = "block";
+  });
+}
 
 function renderSeasonCalendar() {
   var host = document.getElementById("season-calendar");
@@ -51,8 +117,8 @@ function renderSeasonCalendar() {
       if (evs && evs.length) {
         var f = evs[0];
         if (f.type === "bye") { cls += " bye"; label = "R" + f.round + " · Bye"; }
-        else if (f.type === "home") { cls += " home"; label = "R" + f.round + " · vs " + f.away; }
-        else { cls += " away"; label = "R" + f.round + " · vs " + f.home; }
+        else if (f.type === "home") { cls += " home"; label = "R" + f.round + " · vs " + f.away + (f.koLocal ? " · " + f.koLocal : ""); }
+        else { cls += " away"; label = "R" + f.round + " · vs " + f.home + (f.koLocal ? " · " + f.koLocal : ""); }
       }
       html += '<span class="' + cls + '"' + (label ? ' title="' + label.replace(/"/g, "") + '"' : "") + ">" + d + (label ? '<em>' + label + "</em>" : "") + "</span>";
     }

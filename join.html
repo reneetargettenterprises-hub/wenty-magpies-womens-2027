@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join the Flock | Wenty Magpies Women's Premiership 2027</title>
+  <meta name="description" content="Join the Flock — register your Expression of Interest for the Wentworthville Magpies Women's Premiership 2027 combine." />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Archivo+Black&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" type="image/png" href="assets/img/favicon-64.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo-white.png" alt="Wenty Magpies logo" />
+        <span>Wenty Magpies<small>Women's Premiership 2027</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav">
+        <ul>
+          <li><a class="" href="index.html">Home</a></li>
+          <li><a class="" href="key-dates.html">Key Dates</a></li>
+          <li><a class="active" href="join.html">Join the Flock</a></li>
+          <li class="has-more">
+            <button class="more-toggle" aria-expanded="false">More ▾</button>
+            <ul class="more-menu">
+              <li><a class="" href="news.html">News</a></li>
+              <li><a class="" href="roster.html">Roster</a></li>
+              <li><a class="" href="coaches.html">Coaches</a></li>
+              <li><a class="" href="playbook.html">Playbook 🔒</a></li>
+              <li><a class="" href="videos.html">Videos</a></li>
+              <li><a class="" href="gallery.html">Gallery</a></li>
+              <li><a class="" href="archive-2026.html">2026</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Join the Flock</div>
+        <h1>Join the Flock 🪶</h1>
+        <p>Want to pull on the black &amp; white in 2027? Register your Expression of Interest for the **2027 Combine** and our coaches will be in touch.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" style="align-items:start;">
+          <div>
+            <span class="eyebrow">2027 Combine</span>
+            <h2>EOI — Expression of Interest</h2>
+            <p class="lead" style="margin:14px 0 22px;">Fill this in and it opens your email app with everything pre-written, addressed to the club. Takes 2 minutes.</p>
+            <div class="playbook-list" style="grid-template-columns:1fr;">
+              <div class="playbook-item">
+                <div class="icon">📅</div>
+                <div><h3>Combine date</h3><p>2027 combine details announced via News — EOI registrations open now.</p></div>
+              </div>
+              <div class="playbook-item">
+                <div class="icon">📧</div>
+                <div><h3>Where it goes</h3><p>Your EOI is emailed to the club committee. Change the address in <code>assets/js/main.js</code> (<code>initJoinForm</code>).</p></div>
+              </div>
+              <div class="playbook-item">
+                <div class="icon">🐦</div>
+                <div><h3>Who can join</h3><p>Anyone! New players and experienced footballers alike — the Flock grows every season.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <form id="eoi-form" class="card" style="padding:28px;">
+            <div class="form-grid">
+              <div class="field full"><label for="name">Full name *</label><input id="name" name="name" required placeholder="e.g. Jane Smith" /></div>
+              <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required placeholder="you@email.com" /></div>
+              <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="04xx xxx xxx" /></div>
+              <div class="field"><label for="position">Preferred position</label>
+                <select id="position" name="position">
+                  <option>Full Forward</option><option>Forward</option><option>Midfielder</option>
+                  <option>Wing</option><option>Defender</option><option>Ruck</option><option>Anywhere!</option>
+                </select>
+              </div>
+              <div class="field"><label for="experience">Experience</label>
+                <select id="experience" name="experience">
+                  <option>New to football</option><option>1–2 seasons</option><option>3–5 seasons</option><option>6+ seasons</option>
+                </select>
+              </div>
+              <div class="field full"><label for="availability">Combine availability</label><input id="availability" name="availability" placeholder="e.g. Available all combine days / away first weekend" /></div>
+              <div class="field full"><label for="notes">Anything we should know?</label><textarea id="notes" name="notes" placeholder="Tell us about yourself…"></textarea></div>
+              <div class="full">
+                <button class="btn btn-solid" type="submit" style="width:100%;justify-content:center;">🪶 Send my EOI</button>
+                <p id="eoi-sent" style="display:none;margin-top:12px;font-size:0.85rem;color:var(--ash);">Your email app should have opened with the EOI ready to send. If not, email us directly at the club address.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/img/logo-white.png" alt="Wenty Magpies logo" />
+            <span>Wenty Magpies</span>
+          </div>
+          <p style="color:var(--fog);font-size:0.9rem;max-width:34ch;">Wentworthville Magpies Women's Premiership 2027 — the official team hub.</p>
+        </div>
+        <div>
+          <h4>Team</h4>
+          <a href="roster.html">Roster</a>
+          <a href="coaches.html">Coaches</a>
+          <a href="news.html">News</a>
+          <a href="gallery.html">Gallery</a>
+        </div>
+        <div>
+          <h4>Season</h4>
+          <a href="key-dates.html">Key Dates</a>
+          <a href="playbook.html">Playbook</a>
+          <a href="videos.html">Videos</a>
+          <a href="archive-2026.html">2026 Archive</a>
+        </div>
+        <div>
+          <h4>Club</h4>
+          <a href="join.html">Join the Flock</a>
+          <a href="#">Contact</a>
+          <a href="#">Sponsors</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2027</span> Wentworthville Magpies Women's Premiership. All rights reserved.</span>
+        <span>Black &amp; White. Always.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
