@@ -3,12 +3,17 @@
    ============================================================ */
 
 :root {
-  --black: #0a0a0a;
+  /* Brand palette — sampled exactly from the official Wenty Magpies logo */
+  --brand-black: #000000;
+  --brand-white: #ffffff;
+  --brand-gray: #999999;
+
+  --black: #000000;
   --ink: #111111;
   --coal: #1c1c1c;
   --smoke: #2a2a2a;
   --ash: #6b6b6b;
-  --fog: #b5b5b5;
+  --fog: #999999;
   --mist: #e8e8e8;
   --white: #ffffff;
   --offwhite: #f7f7f5;
@@ -134,17 +139,15 @@ h3 { font-size: 1.25rem; }
 }
 .brand img {
   height: 44px;
-  width: 44px;
+  width: auto;
   object-fit: contain;
-  filter: invert(1); /* white logo on black bar; remove when real logo is dark-on-light */
-  background: transparent;
 }
 .brand small {
   display: block;
   font-size: 0.62rem;
   font-weight: 700;
   letter-spacing: 0.28em;
-  color: var(--fog);
+  color: var(--brand-gray);
 }
 
 .main-nav ul {
@@ -534,7 +537,7 @@ h3 { font-size: 1.25rem; }
 .footer-grid a { display: block; font-size: 0.9rem; color: var(--fog); padding: 4px 0; }
 .footer-grid a:hover { color: var(--white); }
 .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
-.footer-brand img { height: 40px; width: 40px; object-fit: contain; filter: invert(1); }
+.footer-brand img { height: 40px; width: auto; object-fit: contain; }
 .footer-brand span { font-family: var(--font-head); font-weight: 900; text-transform: uppercase; color: var(--white); }
 .footer-bottom {
   border-top: 1px solid var(--smoke);

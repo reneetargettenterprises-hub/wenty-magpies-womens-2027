@@ -20,8 +20,8 @@ Built as a static site (plain HTML/CSS/JS, no build step) in a strict **black & 
 
 ## How to customise
 
-- **Logo**: replace `assets/img/logo-placeholder.svg` with the real logo (PNG/SVG). It's referenced in the header, footer and favicon of every page.
-- **Colours**: everything is driven by CSS variables in `assets/css/style.css` under `:root` (`--black`, `--white`, etc.).
+- **Logo**: official logos live in `assets/img/` — `logo.png` (black version, for light backgrounds), `logo-white.png` (white version, used in the black header/footer), `favicon-64.png` (tab icon). To swap, replace those files; every page references them already.
+- **Colours**: brand palette sampled from the logo — `#000000` black, `#FFFFFF` white, `#999999` gray — defined as `--brand-black/white/gray` at the top of `assets/css/style.css` and used throughout via the `--black/--white/--fog` variables.
 - **Players / coaches**: edit the cards in `roster.html` and `coaches.html`.
 - **Fixtures**: the 2027 draw lives in two places — the `.fixture` rows in `key-dates.html` / `index.html`, and `assets/js/fixtures.js` (which drives the season calendar grid). Keep them in sync.
 - **Season calendar**: `content/wenty-magpies-2027.ics` is a ready-to-import calendar of all 14 rounds + byes (kick-off times as published on nswrl.com.au). The "Season Calendar" grid on `key-dates.html` renders from `fixtures.js`. Download buttons on the home and key-dates pages.
