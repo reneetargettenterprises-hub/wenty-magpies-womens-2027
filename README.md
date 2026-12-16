@@ -1,1 +1,37 @@
-# wenty-magpies-womens-2027
+# Wenty Magpies Women's Premiership 2027
+
+Official one-stop hub for the **Wentworthville Magpies Women's Premiership 2027** — fixtures, news, roster, coaches, gallery, playbook, video library, and the 2026 archive.
+
+Built as a static site (plain HTML/CSS/JS, no build step) in a strict **black & white** theme. Host free on **GitHub Pages** (Settings → Pages → Deploy from branch → `main`).
+
+## Pages
+
+| Page | File | Purpose |
+|------|------|---------|
+| Home | `index.html` | Landing — hero, next fixtures, latest news, quick links |
+| News | `news.html` | Announcements & match reports |
+| Key Dates | `key-dates.html` | Fixtures, finals, byes, training, events |
+| Roster | `roster.html` | Squad — numbers, names, positions |
+| Coaches | `coaches.html` | Coaching & support staff |
+| Playbook | `playbook.html` | Team systems + downloadable PDFs |
+| Videos | `videos.html` | Highlights, analysis, 2026 archive clips |
+| Gallery | `gallery.html` | Photos from match days & club events |
+| 2026 Archive | `archive-2026.html` | 2026 results, awards, highlights |
+
+## How to customise
+
+- **Logo**: replace `assets/img/logo-placeholder.svg` with the real logo (PNG/SVG). It's referenced in the header, footer and favicon of every page.
+- **Colours**: everything is driven by CSS variables in `assets/css/style.css` under `:root` (`--black`, `--white`, etc.).
+- **Players / coaches**: edit the cards in `roster.html` and `coaches.html`.
+- **Fixtures**: edit the `.fixture` rows in `key-dates.html` and the home page.
+- **Playbook PDFs**: drop files into `content/` and update the `href`s in `playbook.html`.
+- **Videos**: replace the placeholder `.video-card` links in `videos.html` with YouTube/Vimeo URLs or embeds.
+- **Photos**: drop images into `assets/img/gallery/` and replace the `.ph` tiles in `gallery.html` with `<img>` tags.
+
+## Structure
+
+```
+index.html  news.html  key-dates.html  roster.html  coaches.html
+playbook.html  videos.html  gallery.html  archive-2026.html
+assets/css/style.css   assets/js/main.js   assets/img/   content/
+```
