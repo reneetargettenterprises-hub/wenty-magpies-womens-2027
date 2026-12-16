@@ -1,8 +1,11 @@
 # Wenty Magpies Women's Premiership 2027
 
-Official one-stop hub for the **Wentworthville Magpies Women's Premiership 2027** — fixtures, news, roster, coaches, gallery, playbook, video library, and the 2026 archive.
+The Magpies' Nest — official home of the **Wentworthville Magpies Women's Premiership 2027**: fixtures, news, the flock, coaches, gallery, playbook, film, and the 2026 archive.
 
 Built as a static site (plain HTML/CSS/JS, no build step) in a strict **black & white** theme. Host free on **GitHub Pages** (Settings → Pages → Deploy from branch → `main`).
+
+## Brand voice
+Magpie/bird terminology throughout: the site is **the Nest**, the team is **the flock**, players **join the flock**. Avoid generic words like "hub" or "squad" in site copy. "Black & white" stays (the Magpies' colours).
 
 ## Pages
 
@@ -11,10 +14,10 @@ Built as a static site (plain HTML/CSS/JS, no build step) in a strict **black & 
 | Home | `index.html` | Landing — hero, next fixtures, latest news, quick links |
 | News | `news.html` | Announcements & match reports |
 | Key Dates | `key-dates.html` | Fixtures, finals, byes, training, events |
-| Roster | `roster.html` | Squad — numbers, names, positions |
+| The Flock | `roster.html` | Players — numbers, names, positions |
 | Coaches | `coaches.html` | Coaching & support staff |
 | Playbook | `playbook.html` | Team systems + downloadable PDFs |
-| Videos | `videos.html` | Highlights, analysis, 2026 archive clips |
+| Film from the Nest | `videos.html` | Highlights, analysis, 2026 archive clips |
 | Gallery | `gallery.html` | Photos from match days & club events |
 | 2026 Archive | `archive-2026.html` | 2026 results, awards, highlights |
 
