@@ -115,7 +115,7 @@ function renderCalendarVariants() {
 function initPlaybookGate() {
   var gate = document.getElementById("gate");
   if (!gate) return;
-  var HASH = "01bb35ada8993b5bd0b2729232c0b3a0e8125ffeeeeaa32121748ff0e40e69a0"; // "flock2027"
+  var HASH = "7d0cda6ccb8dd7c9a39af47c506d798a50c694be0d078b39fc081f563442a855"; // "Flock2027!"
   function unlock() {
     gate.classList.add("hidden");
     document.body.classList.remove("locked");
