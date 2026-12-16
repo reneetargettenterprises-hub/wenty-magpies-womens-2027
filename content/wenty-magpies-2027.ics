@@ -27,7 +27,7 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270605T070000Z
 DTEND:20270605T090000Z
 SUMMARY:R3 — WV Magpies vs Bulldogs (Home)
-LOCATION:Ringrose Park\, Sydney
+LOCATION:Ringrose Park\, Wentworthville
 DESCRIPTION:Round 3. Home game at Ringrose Park. Kick-off as published on the official NSWRL draw.
 END:VEVENT
 BEGIN:VEVENT
@@ -36,7 +36,7 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270612T070000Z
 DTEND:20270612T090000Z
 SUMMARY:R4 — WV Magpies vs Mounties (Home)
-LOCATION:Ringrose Park\, Sydney
+LOCATION:Ringrose Park\, Wentworthville
 DESCRIPTION:Round 4. Home game at Ringrose Park. Kick-off as published on the official NSWRL draw.
 END:VEVENT
 BEGIN:VEVENT
@@ -54,7 +54,7 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270627T010000Z
 DTEND:20270627T030000Z
 SUMMARY:R6 — WV Magpies vs Wests Tigers (Home)
-LOCATION:Ringrose Park\, Sydney
+LOCATION:Ringrose Park\, Wentworthville
 DESCRIPTION:Round 6. Home game at Ringrose Park. Kick-off as published on the official NSWRL draw.
 END:VEVENT
 BEGIN:VEVENT
@@ -79,7 +79,7 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270718T010000Z
 DTEND:20270718T030000Z
 SUMMARY:R9 — WV Magpies vs Mounties (Home)
-LOCATION:Ringrose Park\, Sydney
+LOCATION:Ringrose Park\, Wentworthville
 DESCRIPTION:Round 9. Home game at Ringrose Park. Kick-off as published on the official NSWRL draw.
 END:VEVENT
 BEGIN:VEVENT
@@ -115,7 +115,7 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270821T070000Z
 DTEND:20270821T090000Z
 SUMMARY:R13 — WV Magpies vs Sharks (Home)
-LOCATION:Ringrose Park\, Sydney
+LOCATION:Ringrose Park\, Wentworthville
 DESCRIPTION:Round 13. Home game at Ringrose Park. Kick-off as published on the official NSWRL draw.
 END:VEVENT
 BEGIN:VEVENT
@@ -124,7 +124,7 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270828T070000Z
 DTEND:20270828T090000Z
 SUMMARY:R14 — WV Magpies vs Panthers (Home)
-LOCATION:Ringrose Park\, Sydney
+LOCATION:Ringrose Park\, Wentworthville
 DESCRIPTION:Round 14. Home game at Ringrose Park. Kick-off as published on the official NSWRL draw.
 END:VEVENT
 END:VCALENDAR
