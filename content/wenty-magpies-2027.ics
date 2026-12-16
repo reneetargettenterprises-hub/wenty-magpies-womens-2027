@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wentworthville Magpies//Women's Premiership 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WV Magpies — Women's Premiership 2027
+X-WR-CALDESC:Official 2027 NSW Women's Premiership draw. Kick-off times as published on nswrl.com.au.
+BEGIN:VEVENT
+UID:wv-magpies-2027-r1@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART:20270522T030000Z
+DTEND:20270522T050000Z
+SUMMARY:R1 — St George vs WV Magpies (Away)
+LOCATION:Collegians Sporting Complex\, Wollongong
+DESCRIPTION:Round 1 of the 2027 NSW Women's Premiership. Away game. Kick-off as published on the official NSWRL draw.
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r2-bye@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270529
+SUMMARY:R2 — Bye
+DESCRIPTION:Round 2 bye (weekend between R1 and R3).
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r3@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART:20270605T070000Z
+DTEND:20270605T090000Z
+SUMMARY:R3 — WV Magpies vs Bulldogs (Home)
+LOCATION:Ringrose Park\, Sydney
+DESCRIPTION:Round 3. Home game at Ringrose Park. Kick-off as published on the official NSWRL draw.
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r4@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART:20270612T070000Z
+DTEND:20270612T090000Z
+SUMMARY:R4 — WV Magpies vs Mounties (Home)
+LOCATION:Ringrose Park\, Sydney
+DESCRIPTION:Round 4. Home game at Ringrose Park. Kick-off as published on the official NSWRL draw.
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r5@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART:20270619T003000Z
+DTEND:20270619T023000Z
+SUMMARY:R5 — Eels vs WV Magpies (Away)
+LOCATION:James Hardie Centre of Excellence\, Kellyville
+DESCRIPTION:Round 5. Away game. Kick-off as published on the official NSWRL draw.
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r6@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART:20270627T010000Z
+DTEND:20270627T030000Z
+SUMMARY:R6 — WV Magpies vs Wests Tigers (Home)
+LOCATION:Ringrose Park\, Sydney
+DESCRIPTION:Round 6. Home game at Ringrose Park. Kick-off as published on the official NSWRL draw.
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r7-bye@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270703
+SUMMARY:R7 — Bye
+DESCRIPTION:Round 7 bye (weekend between R6 and R8).
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r8@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART:20270710T000000Z
+DTEND:20270710T020000Z
+SUMMARY:R8 — Rabbitohs vs WV Magpies (Away)
+LOCATION:Redfern Oval\, Sydney
+DESCRIPTION:Round 8. Away game. Kick-off as published on the official NSWRL draw.
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r9@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART:20270718T010000Z
+DTEND:20270718T030000Z
+SUMMARY:R9 — WV Magpies vs Mounties (Home)
+LOCATION:Ringrose Park\, Sydney
+DESCRIPTION:Round 9. Home game at Ringrose Park. Kick-off as published on the official NSWRL draw.
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r10@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART:20270724T015500Z
+DTEND:20270724T035500Z
+SUMMARY:R10 — Knights vs WV Magpies (Away)
+LOCATION:Cessnock Sportsground\, Cessnock
+DESCRIPTION:Round 10. Away game. Kick-off as published on the official NSWRL draw.
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r11@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART:20270807T000000Z
+DTEND:20270807T020000Z
+SUMMARY:R11 — Rabbitohs vs WV Magpies (Away)
+LOCATION:Redfern Oval\, Sydney
+DESCRIPTION:Round 11. Away game. Kick-off as published on the official NSWRL draw.
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r12@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART:20270813T220000Z
+DTEND:20270814T000000Z
+SUMMARY:R12 — Roosters vs WV Magpies (Away)
+LOCATION:Venue TBA
+DESCRIPTION:Round 12. Away game. Venue TBA. Kick-off as published on the official NSWRL draw.
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r13@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART:20270821T070000Z
+DTEND:20270821T090000Z
+SUMMARY:R13 — WV Magpies vs Sharks (Home)
+LOCATION:Ringrose Park\, Sydney
+DESCRIPTION:Round 13. Home game at Ringrose Park. Kick-off as published on the official NSWRL draw.
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-magpies-2027-r14@wentworthville-magpies
+DTSTAMP:20270101T000000Z
+DTSTART:20270828T070000Z
+DTEND:20270828T090000Z
+SUMMARY:R14 — WV Magpies vs Panthers (Home)
+LOCATION:Ringrose Park\, Sydney
+DESCRIPTION:Round 14. Home game at Ringrose Park. Kick-off as published on the official NSWRL draw.
+END:VEVENT
+END:VCALENDAR
