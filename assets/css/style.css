@@ -587,7 +587,7 @@ h3 { font-size: 1.25rem; }
   cursor: pointer;
 }
 .more-toggle:hover { background: var(--smoke); color: var(--white); }
-.more-menu {
+.main-nav .more-menu {
   display: none;
   position: absolute;
   right: 0;
@@ -788,7 +788,7 @@ body.locked main, body.locked .site-footer { visibility: hidden; }
   .main-nav > ul { flex-direction: column; align-items: stretch; gap: 2px; }
   .main-nav a { display: block; padding: 12px; }
   .more-toggle { width: 100%; text-align: left; padding: 12px; }
-  .more-menu {
+  .main-nav .more-menu {
     display: none;
     position: static;
     background: var(--smoke);
