@@ -298,9 +298,9 @@ h3 { font-size: 1.25rem; }
   overflow: hidden;
   margin-bottom: 24px;
 }
-.news-feature .txt { padding: 44px 48px; }
-.news-feature .txt p { color: var(--ash); margin: 0 0 20px; line-height: 1.75; }
-.news-feature .txt h2 { line-height: 1.15; margin-bottom: 6px; }
+.news-feature .txt { padding: 52px 56px; }
+.news-feature .txt p { color: var(--ash); margin: 0 0 24px; line-height: 1.85; font-size: 1.02rem; }
+.news-feature .txt h2 { line-height: 1.12; margin: 14px 0 10px; font-size: clamp(1.7rem, 3vw, 2.3rem); }
 .news-feature .ph {
   background: var(--smoke);
   min-height: 260px;
