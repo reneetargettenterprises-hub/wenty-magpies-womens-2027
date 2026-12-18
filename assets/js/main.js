@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 /* ---- Draft yearly calendar variants (calendar.html) ----
-   Preseason: 2027-03-01 .. 2027-05-21. In-competition: from 2027-05-22.
+   Preseason: 2027-03-15 .. 2027-05-21. In-competition: from 2027-05-22.
    Variant 1: training Mon/Wed/Fri all season.
    Variant 2: Mon/Wed/Fri + fortnightly Saturday (from Sat 2027-03-06) in preseason only. */
 function renderCalendarVariants() {
@@ -44,7 +44,7 @@ function renderCalendarVariants() {
   var host2 = document.getElementById("variant-2");
   if (!host1 || !host2 || !window.MAGPIES_FIXTURES_2027) return;
 
-  var PRESEASON_START = "2027-03-01";
+  var PRESEASON_START = "2027-03-15";
   var IN_COMP_START = "2027-05-22";
   var FORTNIGHT_START = "2027-03-06";
   var NIGHTS = [1, 3, 5]; // Mon, Wed, Fri (0=Sun)
