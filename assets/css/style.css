@@ -815,3 +815,45 @@ body.locked main, body.locked .site-footer { visibility: hidden; }
 @media (max-width: 520px) {
   .cal-months, .cal-months.six { grid-template-columns: 1fr; }
 }
+
+/* ---------- Sponsor banner & grid ---------- */
+
+.sponsor-banner {
+  background: var(--offwhite);
+  border-top: 1px solid var(--mist);
+  border-bottom: 1px solid var(--mist);
+  padding: 26px 0;
+}
+.sponsor-banner .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  flex-wrap: wrap;
+}
+.sponsor-label {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ash);
+}
+.sponsor-row { display: flex; align-items: center; gap: 36px; flex-wrap: wrap; justify-content: center; }
+.sponsor-row img { height: 44px; width: auto; object-fit: contain; }
+.sponsor-more { font-size: 0.8rem; font-weight: 700; text-decoration: underline; }
+
+.sponsor-grid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+.sponsor-logo {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 22px 30px;
+  box-shadow: var(--shadow);
+}
+.sponsor-logo img { height: 84px; width: auto; display: block; }
